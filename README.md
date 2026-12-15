@@ -1,6 +1,6 @@
 # 星渡 · Starferry
 
-**[在线游玩](https://starferry.ekko980504.chatgpt.site)** · 无需登录，支持电脑和手机
+**[在线游玩](https://mgdgs.github.io/starferry/)** · 无需登录，支持电脑和手机
 
 一笔连起海上的星座，听星星奏出旋律。从第一艘帆船到最后一头星鲸，每点亮一幅星图，就能读到一段海边的故事。
 
@@ -29,4 +29,10 @@
 
 ## 发布方式
 
-在线版本由 ChatGPT Sites 托管。更新游戏时，请将新版 `index.html` 同步到 Sites 并重新发布。向 GitHub 推送代码不会自动更新线上版本。
+游戏由 [GitHub Pages](https://mgdgs.github.io/starferry/) 托管，发布源为 `gh-pages` 分支的根目录。将修改提交到本地 `main` 分支后，运行以下命令即可同时更新源码和发布分支。
+
+```sh
+git push origin main main:gh-pages
+```
+
+可以在 [Actions](https://github.com/MGDGS/starferry/actions) 查看构建与部署进度。
