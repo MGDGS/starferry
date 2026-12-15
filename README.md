@@ -1,5 +1,7 @@
 # 星渡 · Starferry
 
+**[在线游玩](https://starferry.ekko980504.chatgpt.site)** · 无需登录，支持电脑和手机
+
 一笔连起海上的星座，听星星奏出旋律。从第一艘帆船到最后一头星鲸，每点亮一幅星图，就能读到一段海边的故事。
 
 ![星渡第一关，两个船帆已点亮，船身等待连线](preview.png)
@@ -24,3 +26,7 @@
 下载 [index.html](https://raw.githubusercontent.com/MGDGS/starferry/main/index.html)，用现代浏览器打开即可。画面、关卡和音效都在这个文件里，无需安装依赖或启动服务器。
 
 游戏使用 Canvas 绘制海岸与夜空，使用 SVG 呈现星图，使用 Web Audio 合成音符。进度保存在当前浏览器的本地存储中，换设备或换网址后不会自动同步。
+
+## 发布方式
+
+在线版本由 ChatGPT Sites 托管。更新游戏时，请将新版 `index.html` 同步到 Sites 并重新发布。向 GitHub 推送代码不会自动更新线上版本。
